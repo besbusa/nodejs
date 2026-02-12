@@ -16,5 +16,9 @@
     "url": "https://github.com/besbusa/nodejs/issues"
   },
   "homepage": "https://github.com/besbusa/nodejs#readme",
-  "description": ""
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "uuid": "^13.0.0"
+  }
 }
