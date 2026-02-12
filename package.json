@@ -1,12 +1,20 @@
 {
   "name": "customers",
   "version": "1.0.0",
-  "main": "src/app.js",
+  "main": "index.js",
   "scripts": {
-    "start": "node src/app.js"
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/besbusa/nodejs.git"
   },
   "keywords": [],
-  "author": "", 
+  "author": "",
   "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/besbusa/nodejs/issues"
+  },
+  "homepage": "https://github.com/besbusa/nodejs#readme",
   "description": ""
 }
